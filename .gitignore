@@ -1,0 +1,124 @@
+## ============================================================
+## SmartBusiness Platform - .gitignore
+## ASP.NET Core 8 + React (Vite + TypeScript)
+## ============================================================
+
+# -----------------------------------------------
+# .NET Build Outputs
+# -----------------------------------------------
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+.vs/
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+
+# Publish output
+[Pp]ublish/
+[Rr]elease/
+[Dd]ebug/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# -----------------------------------------------
+# ASP.NET Core & Entity Framework
+# -----------------------------------------------
+appsettings.Development.json
+appsettings.Production.json
+*.pfx
+*.p12
+
+# EF Core Migrations (keep - needed for DB setup)
+# !**/Migrations/
+
+# -----------------------------------------------
+# Node.js / React Frontend
+# -----------------------------------------------
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Vite
+.vite/
+
+# npm / yarn
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# TypeScript cache
+*.tsbuildinfo
+
+# -----------------------------------------------
+# Docker
+# -----------------------------------------------
+docker-compose.override.yml
+
+# -----------------------------------------------
+# OS & System Files
+# -----------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+*.stackdump
+
+# -----------------------------------------------
+# Logs & Temp
+# -----------------------------------------------
+*.log
+logs/
+*.tmp
+*.temp
+.temp/
+
+# -----------------------------------------------
+# Secrets & Sensitive Files (DO NOT COMMIT)
+# -----------------------------------------------
+*.env
+.env
+.env.local
+.env.*.local
+secrets.json
+*secrets*
+*.pem
+*.key
+CREDENTIALS.md
+
+# -----------------------------------------------
+# Test Results
+# -----------------------------------------------
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage/

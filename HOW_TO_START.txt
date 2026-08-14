@@ -1,0 +1,57 @@
+================================================================================
+HOW TO START THE SMART BUSINESS MANAGEMENT PLATFORM (ERP + CRM + AI)
+================================================================================
+
+PREREQUISITES:
+1. .NET 8 SDK installed
+2. Node.js (v24.x LTS or v18+) installed
+3. PostgreSQL 17 installed & running on port 5432 (Password: postgres)
+4. Ollama installed (optional for offline live Llama3 AI)
+
+--------------------------------------------------------------------------------
+METHOD 1: QUICK START (AUTOMATED LAUNCH VIA COMMAND PROMPT / POWERSHELL)
+--------------------------------------------------------------------------------
+
+STEP 1: Start Backend ASP.NET Core Web API
+------------------------------------------
+Open Terminal / PowerShell and run:
+
+  cd "f:\for fun\Asp.Net"
+  dotnet run --project src/SmartBusiness.Api/SmartBusiness.Api.csproj
+
+- Backend API will start at: http://localhost:5227
+- Interactive Swagger API Docs: http://localhost:5227/swagger
+
+
+STEP 2: Start Frontend React UI
+--------------------------------
+Open a SECOND Terminal / PowerShell and run:
+
+  cd "f:\for fun\Asp.Net\src\SmartBusiness.Client"
+  npm run dev
+
+- Frontend UI will start at: http://localhost:5173
+- Open http://localhost:5173 in your web browser!
+
+
+--------------------------------------------------------------------------------
+METHOD 2: DOCKER COMPOSE LAUNCH (PRODUCTION READY)
+--------------------------------------------------------------------------------
+
+If you have Docker Desktop installed, open Terminal in root folder and run:
+
+  cd "f:\for fun\Asp.Net"
+  docker-compose up --build
+
+- PostgreSQL, Redis, and Web API will launch in containerized mode.
+
+
+--------------------------------------------------------------------------------
+DEFAULT ADMIN LOGIN CREDENTIALS
+--------------------------------------------------------------------------------
+URL: http://localhost:5173 or http://localhost:5227/swagger
+Username: admin
+Email: admin@smartbusiness.lk
+Password: Admin@123456
+Role: Admin
+================================================================================
